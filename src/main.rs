@@ -96,7 +96,7 @@ fn main() -> Result<()> {
             println!("database page size: {page_size}");
 
             // Print number of tables
-            println!("Number of tables: {}", page_header.cell_count);
+            println!("number of tables: {}", page_header.cell_count);
         }
         _ => bail!("Missing or invalid command passed: {command}"),
     }
